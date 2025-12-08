@@ -58,3 +58,46 @@ $route['api/pacientes/(:num)']['GET'] = 'api/Pacientes/ver/$1';
 $route['api/pacientes']['POST'] = 'api/Pacientes/crear';
 $route['api/pacientes/(:num)']['PUT'] = 'api/Pacientes/actualizar/$1';
 $route['api/pacientes/(:num)']['DELETE'] = 'api/Pacientes/eliminar/$1';
+// API Medicos
+$route['api/medicos']['GET'] = 'api/Medicos/index';
+$route['api/medicos/(:num)']['GET'] = 'api/Medicos/ver/$1';
+$route['api/medicos']['POST'] = 'api/Medicos/crear';
+$route['api/medicos/(:num)']['PUT'] = 'api/Medicos/actualizar/$1';
+$route['api/medicos/(:num)']['DELETE'] = 'api/Medicos/eliminar/$1';
+
+// API Especialidades
+$route['api/especialidades']['GET'] = 'api/Especialidades/index';
+$route['api/especialidades/(:num)']['GET'] = 'api/Especialidades/ver/$1';
+$route['api/especialidades']['POST'] = 'api/Especialidades/crear';
+$route['api/especialidades/(:num)']['PUT'] = 'api/Especialidades/actualizar/$1';
+$route['api/especialidades/(:num)']['DELETE'] = 'api/Especialidades/eliminar/$1';
+
+// API EstadosCita
+$route['api/estadoscita']['GET'] = 'api/EstadosCita/index';
+$route['api/estadoscita/(:num)']['GET'] = 'api/EstadosCita/ver/$1';
+$route['api/estadoscita']['POST'] = 'api/EstadosCita/crear';
+$route['api/estadoscita/(:num)']['PUT'] = 'api/EstadosCita/actualizar/$1';
+$route['api/estadoscita/(:num)']['DELETE'] = 'api/EstadosCita/eliminar/$1';
+
+// API Horarios
+$route['api/horarios']['GET'] = 'api/Horarios/index';
+$route['api/horarios/(:num)']['GET'] = 'api/Horarios/ver/$1';
+$route['api/horarios']['POST'] = 'api/Horarios/crear';
+$route['api/horarios/(:num)']['PUT'] = 'api/Horarios/actualizar/$1';
+$route['api/horarios/(:num)']['DELETE'] = 'api/Horarios/eliminar/$1';
+
+// API Citas
+$route['api/citas']['GET'] = 'api/Citas/index';
+$route['api/citas/(:num)']['GET'] = 'api/Citas/ver/$1';
+$route['api/citas']['POST'] = 'api/Citas/crear';
+$route['api/citas/(:num)']['PUT'] = 'api/Citas/actualizar/$1';
+$route['api/citas/(:num)']['DELETE'] = 'api/Citas/eliminar/$1';
+
+// API Historial
+$route['api/historial']['GET'] = 'api/Historial/index';
+$route['api/historial/(:num)']['GET'] = 'api/Historial/ver/$1';
+$route['api/historial']['POST'] = 'api/Historial/crear';
+$route['api/historial/(:num)']['DELETE'] = 'api/Historial/eliminar/$1';
+
+// API Usuarios (login)
+$route['api/usuarios/login']['POST'] = 'api/Usuarios/login';
